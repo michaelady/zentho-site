@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How to delete your Zentho account and cloud data, in the app or by request. No login is required to read this page.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Delete your Zentho account</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="wrap">
+    <header>
+      <p class="brand"><a href="index.html">Zentho</a></p>
+      <nav aria-label="Pages">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="delete-account.html" aria-current="page">Delete account</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="content">
+      <h1>Delete your Zentho account</h1>
+      <p>Zentho (Android package <code>com.zentho.zentho</code>) is a personal finance tracker. This page is the public way to ask for your account and cloud data to be deleted, including if you no longer have the app installed. You do not need to sign in, or to have the app installed, to read this page or to send a request. See the <a href="privacy.html">privacy policy</a> for what is stored.</p>
+
+      <h2>Delete it yourself in the app</h2>
+      <ol>
+        <li>Open Zentho and sign in with the same Google account or email.</li>
+        <li>Go to <strong>User</strong> or <strong>Settings</strong>.</li>
+        <li>Choose <strong>Delete account</strong> and confirm.</li>
+      </ol>
+      <p>That deletes the Firestore documents under your user id (<code>users/{uid}</code>, including the encrypted ledger and wrapped keys) and deletes the Firebase Authentication user. It does not wipe the copy already stored on the phone. Use <strong>Clear all data</strong> on that device if you want the local copy gone too. A household invite document is deleted when this device still has the share id.</p>
+      <p>Zentho cannot decrypt a forgotten passphrase. Deleting the account throws away the ciphertext. It does not recover the data.</p>
+
+      <h2>If you cannot sign in</h2>
+      <p>Send a deletion request from the email address on the account, or from the Google account you used. Include the email address you signed up with so the operator can find the Firebase user. Contact:</p>
+      <ul>
+        <li>Email <a href="mailto:michaelady10@gmail.com">michaelady10@gmail.com</a>.</li>
+        <li>Or open a request at <a href="https://github.com/michaelady/PersonalFinanceTracker/issues">github.com/<wbr>michaelady/<wbr>PersonalFinanceTracker/<wbr>issues</a>.</li>
+      </ul>
+      <p>The operator will delete the Firebase Authentication user and the Firestore data under that user id. Quote caches and API tokens never leave the device, so they are removed by uninstalling the app or by Clear all data.</p>
+
+      <h2>What is deleted and what stays</h2>
+      <ul>
+        <li><strong>Deleted from the cloud:</strong> the Firebase Authentication user, and the Firestore documents under that user id, including the encrypted ledger and wrapped keys.</li>
+        <li><strong>Stays on the phone until you remove it:</strong> the on-device copy of the ledger, the quote cache, and any quote API tokens. Clear all data in the app, or uninstall Zentho, to remove them. Android Auto Backup of this app data is turned off.</li>
+      </ul>
+    </main>
+    <footer>
+      <p>Zentho · Android package <code>com.zentho.zentho</code></p>
+      <p>Contact: <a href="mailto:michaelady10@gmail.com">michaelady10@gmail.com</a> · <a href="privacy.html">Privacy policy</a></p>
+    </footer>
+  </div>
+</body>
+</html>
