@@ -6,8 +6,6 @@
   --card: #ffffff;
   --line: #d3e3e3;
   --muted: #3d5252;
-  --mark: #fff6d8;
-  --mark-line: #c9a227;
 }
 
 *,
@@ -173,14 +171,6 @@ code {
   color: var(--muted);
   font-weight: 400;
   font-size: 0.95rem;
-}
-
-.placeholder {
-  padding: 0.05em 0.35em;
-  background: var(--mark);
-  border: 1px solid var(--mark-line);
-  border-radius: 0.25em;
-  font-weight: 700;
 }
 
 footer {

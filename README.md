@@ -13,9 +13,9 @@ Plain static HTML. No trackers, no external scripts, and no external fonts.
 
 The privacy policy is dated 3 December 2026.
 
-## Contact email
+## Contact
 
-The source pages do not name a contact email. They point at the developer email on the Google Play listing. Every page here uses the placeholder **PLACEHOLDER_CONTACT_EMAIL**. Replace that token with the Play listing address before you submit the listing.
+Questions and deletion requests: [michaelady10@gmail.com](mailto:michaelady10@gmail.com).
 
 ## Source
 
